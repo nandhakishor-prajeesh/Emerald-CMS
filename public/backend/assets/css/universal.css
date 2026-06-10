@@ -1,0 +1,29 @@
+/* Remove native arrow */
+        .custom-select {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            padding-right: 2.5rem;
+        }
+
+        /* Arrow wrapper */
+        .select-wrapper {
+            position: relative;
+        }
+
+        /* Custom arrow */
+        .select-arrow {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+            color: #6c757d;
+            font-size: 0.85rem;
+            z-index: 5;
+        }
+
+        .btn-height{
+            height: 38px;
+            align-content: center;
+        }
